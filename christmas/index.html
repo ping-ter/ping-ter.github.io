@@ -562,13 +562,13 @@ body.crt-mode .tv-foot {
   <footer class="gift-footer">
     <div class="gift-from">From Zoe</div>
     <div class="gift-controls stage-pill">
-      <button class="ctrl-btn pill-btn" id="btnScatter" data-icon="sparkles" title="散开为星河或汇聚为圣诞树">散开星河</button>
-      <button class="ctrl-btn pill-btn" id="btnTextMorph" data-icon="typography" title="粒子变形成发光文字">粒子文字</button>
-      <button class="ctrl-btn pill-btn" id="btnReplay" data-icon="refresh" title="重播汇聚动画">重播</button>
-      <button class="ctrl-btn pill-btn" id="btnFitView" data-icon="eye" title="恢复完整树体视图">全貌</button>
-      <button class="ctrl-btn pill-btn" id="btnMusic" data-icon="player-play" title="播放或暂停八音盒音乐">播放音乐</button>
+      <button class="ctrl-btn pill-btn" id="btnScatter" data-icon="sparkles" title="散开为星河或汇聚为圣诞树"></button>
+      <button class="ctrl-btn pill-btn" id="btnTextMorph" data-icon="typography" title="粒子变形成发光文字"></button>
+      <button class="ctrl-btn pill-btn" id="btnReplay" data-icon="refresh" title="重播汇聚动画"></button>
+      <button class="ctrl-btn pill-btn" id="btnFitView" data-icon="eye" title="恢复完整树体视图"></button>
+      <button class="ctrl-btn pill-btn" id="btnMusic" data-icon="player-play" title="播放或暂停八音盒音乐"></button>
     </div>
-    <div class="hint">拖拽旋转 · 滚轮缩放 · 点击烟花 / 照片放大 · 双击散开星河</div>
+    <div class="hint"></div>
   </footer>
       </div>
       <div class="tv-hardware" aria-hidden="true">
@@ -2790,15 +2790,15 @@ body.crt-mode .tv-foot {
 
       function syncMusicUI(playing) {
         if (!btnMusic) return;
-        Icons.set(btnMusic, playing ? 'volume' : 'player-play', playing ? '音乐播放中' : '播放音乐');
+        Icons.set(btnMusic, playing ? 'volume' : 'player-play', playing ? '' : '');
         btnMusic.classList.toggle('active', playing);
       }
 
       function syncMorphUI() {
         const mode = engine.getMorphMode();
-        Icons.set(btnScatter, mode === 'scatter' ? 'christmas-tree' : 'sparkles', mode === 'scatter' ? '汇聚圣诞树' : '散开星河');
+        Icons.set(btnScatter, mode === 'scatter' ? 'christmas-tree' : 'sparkles', mode === 'scatter' ? '' : '');
         btnScatter.classList.toggle('active', mode === 'scatter');
-        Icons.set(btnTextMorph, mode === 'text' ? 'christmas-tree' : 'typography', mode === 'text' ? '变回圣诞树' : '粒子文字');
+        Icons.set(btnTextMorph, mode === 'text' ? 'christmas-tree' : 'typography', mode === 'text' ? '' : '');
         btnTextMorph.classList.toggle('active', mode === 'text');
       }
 
